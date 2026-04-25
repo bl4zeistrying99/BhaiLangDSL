@@ -1,23 +1,5 @@
 # BhaiLang — Architectural Enhancement of a Hinglish DSL
 
-<p align="center">
-  <strong>Team CompileX &nbsp;|&nbsp; CD-VI-T043 &nbsp;</strong><br>
-  BTech CSE — Compiler Design Project — Semester VI
-</p>
-
----
-
-## Team
-
-| Name | Roll No | Email | Role |
-|---|---|---|---|
-| **Bhawesh Gunjiyal** | 23021700 | mailbl4ze99@gmail.com | Team Lead |
-| Rahul Mehta | 23021291 | rahulmehta712004@gmail.com | Member |
-| Aman Uniyal | 23021109 | amanuniyal123456@gmail.com | Member |
-| Ajay Singh Jethi | 23021267 | ajayjethi416@gmail.com | Member |
-
----
-
 ## Project Overview
 
 BhaiLang is an interpreted domain-specific language (DSL) where programs are written in Hinglish — a mix of Hindi and English. This project is a fork of [DulLabs/bhai-lang](https://github.com/DulLabs/bhai-lang) with two major architectural enhancements added across three phases.
@@ -506,6 +488,3 @@ BhaiLang uses a **Tree-Walking Interpreter** — it executes the AST directly wi
 
 ---
 
-<p align="center">
-  &nbsp; BTech CSE Semester VI &nbsp;|&nbsp; CD-VI-T043 &nbsp;|&nbsp; Team CompileX
-</p>
